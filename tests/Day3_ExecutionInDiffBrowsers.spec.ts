@@ -10,4 +10,10 @@ Step 1: Created a repository => It is kind of folder
         3. locat git repo => the status will be clean
         4. push to git hub
 
+
+NOTEE: Git commands
+1. Git init      => to get the local git
+2. git add .     => to add all the files to staging area
+3. git commit -m => to commit all the files to local git
+
 */

@@ -14,8 +14,8 @@ import { test, expect, chromium } from '@playwright/test'
 // test('testcase name','arrow function')
 // normal arrow function for execution we have to call it but test() no need to call it by default your playwright runner will call it automatically
 
-test('Launching chromium', async () => {
-    console.log('this is first program');
+    test('Launching chromium', async () => {
+        console.log('this is first program');
 
 
     /*
@@ -84,7 +84,7 @@ if we dont specify .spec.ts it wont be identified as a test
 // If we run this through terminal it will run in all the browser which we have mentioned in config file under projects
 
 // all the browser interaction will be asynchoronus
-// asynchoronus means there will be a chance that it will be executed parallely it wont wait unit a particular step is completed so fat that we are going to use await 
+// asynchoronus means there will be a chance that it will be executed parallely it wont wait unit a particular step is completed so for that we are going to use await 
 
 
 

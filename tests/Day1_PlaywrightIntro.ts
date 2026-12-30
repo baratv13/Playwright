@@ -50,9 +50,10 @@ NOTEE: Playwright API set of predefined function or methods which allows you to 
 
 NOTEE: Cient is a Program script which will be pushed to server 
 
-IMP: In playwright once we do installation these binaries will be downloaded automatically
 
 NOTEE: Nightly firfox will match 98/99 % of real firefox browser only there are some rendering differences
+
+IMP: In playwright once we do installation these binaries will be downloaded automatically
 
 CDP => Chrome DevTools Protocol
 
